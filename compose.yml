@@ -1,0 +1,10 @@
+services:
+  orchestrator:
+    build: orchestrator
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  print-args-image:
+    build: print-args
+    image: print-args
+    pull_policy: never
